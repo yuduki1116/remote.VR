@@ -1,0 +1,7 @@
+host/target/
+driver/build/
+ios/VROS.xcodeproj/
+ios/build/
+artifacts/
+.repo_url
+*.vros_backup

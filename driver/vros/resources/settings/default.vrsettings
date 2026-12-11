@@ -1,0 +1,14 @@
+{
+  "driver_vros": {
+    "windowX": 0,
+    "windowY": 0,
+    "windowWidth": 1920,
+    "windowHeight": 1080,
+    "renderWidth": 960,
+    "renderHeight": 1080,
+    "fovHorizontalDegrees": 100.0,
+    "ipd": 0.063,
+    "hmdHeight": 1.6,
+    "udpPort": 9100
+  }
+}

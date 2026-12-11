@@ -1,0 +1,36 @@
+name: VROS
+options:
+  bundleIdPrefix: com.yuduki
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+targets:
+  VROS:
+    type: application
+    platform: iOS
+    sources:
+      - VROS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yuduki.vros
+        MARKETING_VERSION: "3.0"
+        CURRENT_PROJECT_VERSION: "3"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        ENABLE_BITCODE: "NO"
+    info:
+      path: VROS/Info.plist
+      properties:
+        CFBundleDisplayName: VROS
+        UILaunchScreen: {}
+        UIRequiredDeviceCapabilities: [arm64]
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIStatusBarHidden: true
+        UIViewControllerBasedStatusBarAppearance: false
+        NSCameraUsageDescription: パススルー映像をPCへ送るためにカメラを使用します。
+        NSMotionUsageDescription: 頭の向きをPCへ送るためにモーションセンサーを使用します。
+        NSLocalNetworkUsageDescription: 同じネットワーク上のPCと通信するために使用します。

@@ -1,0 +1,7 @@
+{
+  "alwaysActivate": true,
+  "name": "vros",
+  "directory": "",
+  "resourceOnly": false,
+  "hmd_presence": []
+}
